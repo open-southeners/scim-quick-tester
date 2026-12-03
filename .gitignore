@@ -1,0 +1,6 @@
+/.env
+/vendor/
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+/storage/*
+!/storage/.gitkeep
