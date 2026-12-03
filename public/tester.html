@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'self'">
+  <title>SCIM Quick Tester</title>
+  <link rel="stylesheet" href="/tester.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>SCIM Quick Tester</h1>
+      <p>Run 19 HTTP checks against an isolated Laravel SCIM sandbox with two test tenants.</p>
+    </header>
+    <form id="setup">
+      <label for="access-code">Tester access code</label>
+      <div class="controls">
+        <input id="access-code" type="password" required autocomplete="off" spellcheck="false">
+        <button id="run" type="submit">Run SCIM checks</button>
+      </div>
+    </form>
+    <p id="summary" class="summary" role="status">Ready to run</p>
+    <ol id="results"></ol>
+  </main>
+  <script src="/tester.js" defer></script>
+</body>
+</html>

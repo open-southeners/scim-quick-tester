@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: scim-quick-tester
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: SCIM_TESTER_ACCESS_KEY
+        generateValue: true

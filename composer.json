@@ -1,0 +1,32 @@
+{
+    "name": "open-southeners/scim-quick-tester",
+    "description": "Browser-based SCIM smoke tests against an isolated Laravel sandbox.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "ext-pdo_sqlite": "*",
+        "laravel/framework": "^13.0",
+        "open-southeners/laravel-scim": "dev-tester-snapshot"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "packages/laravel-scim",
+            "options": {
+                "symlink": false,
+                "versions": {
+                    "open-southeners/laravel-scim": "dev-tester-snapshot"
+                }
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
